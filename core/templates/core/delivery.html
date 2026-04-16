@@ -1,0 +1,46 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<h2>Оформлення замовлення</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <div class="row">
+        <div class="col-md-6">
+            <label>Ім'я:</label>
+            {{ form.first_name }}
+        </div>
+        <div class="col-md-6">
+            <label>Прізвище:</label>
+            {{ form.last_name }}
+        </div>
+    </div>
+
+    <div class="row mt-2">
+        <div class="col-md-6">
+            <label>Телефон:</label>
+            {{ form.phone }}
+        </div>
+        <div class="col-md-6">
+            <label>Email:</label>
+            {{ form.email }}
+        </div>
+    </div>
+
+    <div class="mt-2">
+        <label>Адреса доставки:</label>
+        {{ form.address }}
+    </div>
+
+    <div class="mt-2">
+        <label>Деталі замовлення:</label>
+        {{ form.order_details }}
+    </div>
+
+    <button class="btn btn-main mt-3">Замовити</button>
+</form>
+
+
+{% endblock %}

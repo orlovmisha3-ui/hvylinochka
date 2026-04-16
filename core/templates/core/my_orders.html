@@ -1,0 +1,25 @@
+<table class="table">
+    <tr>
+        <th>Ім'я</th>
+        <th>Адреса</th>
+        <th>Статус</th>
+        <th>Дата</th>
+    </tr>
+
+    {% for order in orders %}
+    <tr>
+        <td>{{ order.first_name }}</td>
+        <td>{{ order.address }}</td>
+        <td>
+            {% if order.status == 'new' %}
+                <span class="badge bg-warning">Нове</span>
+            {% elif order.status == 'in_progress' %}
+                <span class="badge bg-primary">В процесі</span>
+            {% else %}
+                <span class="badge bg-success">Виконано</span>
+            {% endif %}
+        </td>
+        <td>{{ order.created_at }}</td>
+    </tr>
+    {% endfor %}
+</table>

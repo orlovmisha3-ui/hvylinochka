@@ -1,0 +1,35 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">Контакти</h2>
+
+<div class="row">
+
+    <!-- ИНФА -->
+    <div class="col-md-6">
+        <p><strong>📞 Телефон:</strong> +380 XX XXX XX XX</p>
+        <p><strong>📧 Email:</strong> hvylinochka@gmail.com</p>
+        <p><strong>💬 Telegram:</strong> @hvylinochka</p>
+        <p><strong>📱 Viber:</strong> +380 XX XXX XX XX</p>
+        <p><strong>🕒 Графік роботи:</strong> 09:00 – 21:00</p>
+        <p><strong>📍 Адреса:</strong> м. Київ, вул. Хрещатик</p>
+    </div>
+
+    <!-- КАРТА -->
+    <div class="col-md-6">
+        <h4>Наш офіс</h4>
+        <div id="map" style="height:400px;"></div>
+    </div>
+
+</div>
+
+<!-- Карта (простая без API 🔥) -->
+<iframe
+    src="https://maps.google.com/maps?q=Kyiv&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    width="100%"
+    height="400"
+    style="border:0;">
+</iframe>
+
+{% endblock %}ц
